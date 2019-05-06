@@ -4,7 +4,7 @@ You can browse the [live demo here](https://apas.github.io/athena/).
 
 ## Why athena?
 
-Because it is the simplest, yet aesthetically pure, static blog generator with paramount focus on the reading experience. As a WordPress user since 2007, I think it's time for a change. Other static blog generators are too feature heavy and bloated. athena just works.
+Because it's a simple, yet aesthetically pure, static blog generator with paramount focus on the reading experience. As a WordPress user since 2007, I think it's time for a change. Other static blog generators are too feature heavy and bloated. athena just works.
 
 ### Tufte CSS
 
