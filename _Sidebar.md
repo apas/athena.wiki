@@ -1,1 +1,0 @@
-athena is an elegant, minimalist, simple static blog generator written in Python.
