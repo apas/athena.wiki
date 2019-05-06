@@ -133,3 +133,7 @@ text. For the complete cross-reference documentation please visit the
 ### Atom feed
 
 athena generates an Atom feed at the `/feed.atom` endpoint.
+
+[elems]: https://raw.githubusercontent.com/apas/athena/pandoc/pages/elements.md
+[mml]: https://www.w3.org/Math/whatIsMathML.html
+[pdcf]: https://github.com/lierdakil/pandoc-crossref
